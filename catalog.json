@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
+  "sourceCommit": "2791b3e8e55c9dc5c9042c0a9aa354d3cfc10d3c",
   "purposes": [
     {
       "id": "reading",
@@ -54,7 +54,7 @@
       "purpose": "listening",
       "index": "resources/tts/index.json",
       "count": 6,
-      "indexSha256": "850096a64b29978b5fd9a22340524ec500d3fca7cb392cb6ecfaed6e4cae19d6"
+      "indexSha256": "8ed0bb4327b9464d7ff68aaa4cbb057ed03aa4dd767b1aa4980ccb246faa8de1"
     },
     {
       "id": "listening-effects",

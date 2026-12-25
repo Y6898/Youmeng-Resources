@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
+  "sourceCommit": "2791b3e8e55c9dc5c9042c0a9aa354d3cfc10d3c",
   "type": "tts",
   "resources": [
     {
       "id": "tts.builtin_microsoft_translator",
       "name": "微软翻译",
-      "author": "Legado",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T05:23:01.000Z",
       "updatedAt": "2026-11-15T05:23:01.000Z",
@@ -60,7 +60,7 @@
     {
       "id": "tts.mimo_v25_tts",
       "name": "Xiaomi MiMo V2.5 TTS",
-      "author": "Legado",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T07:49:34.000Z",
       "updatedAt": "2026-11-15T07:49:34.000Z",
@@ -81,7 +81,7 @@
     {
       "id": "tts.mossland_tts",
       "name": "Mossland",
-      "author": "Legado NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T07:49:34.000Z",
       "updatedAt": "2026-11-15T07:49:34.000Z",
@@ -102,7 +102,7 @@
     {
       "id": "tts.next_edge_proxy",
       "name": "Next Edge TTS",
-      "author": "Legado",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T05:23:01.000Z",
       "updatedAt": "2026-11-15T05:23:01.000Z",
@@ -123,7 +123,7 @@
     {
       "id": "tts.stepaudio_25_tts",
       "name": "阶跃星辰 StepAudio 2.5 TTS",
-      "author": "Legado NG local adapter",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T07:49:34.000Z",
       "updatedAt": "2026-11-15T07:49:34.000Z",
