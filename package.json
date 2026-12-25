@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "阅读 NG 资源目录与自动版本工具",
+  "description": "幽梦·阅读 资源目录与自动版本工具",
   "engines": {
     "node": ">=22"
   },

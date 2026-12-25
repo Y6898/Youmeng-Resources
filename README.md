@@ -1,6 +1,6 @@
-# 阅读 NG 资源仓库
+# 幽梦·阅读资源仓库
 
-为阅读 NG 集中维护资源，按“用途 → 资源类型”浏览。开发者提交资源文件及说明，工具自动生成用途分类、文件校验信息和更新版本。
+为幽梦·阅读 集中维护资源，按“用途 → 资源类型”浏览。开发者提交资源文件及说明，工具自动生成用途分类、文件校验信息和更新版本。
 
 | 一级用途 | 当前资源类型 | 稳定分类 ID |
 |---|---|---|
@@ -35,7 +35,7 @@ resources/
 | `resources/fonts/`、`resources/backgrounds/` | 保留的历史资源，不再加入目录 |
 | `resources/tts/` | 听书下的在线 TTS 脚本、离线语音整合包说明与接口模板 |
 | `resources/listening-effects/` | 独立的听书动效 ZIP、资源说明和目录预览图 |
-| `resources/themes/` | 外观下的 NG 主题包或对应导入器支持的 ZIP |
+| `resources/themes/` | 外观下的 幽梦·阅读 主题包或对应导入器支持的 ZIP |
 | `resources/widget-skins/` | 首页组件皮肤 ZIP 与资源说明 |
 | `resources/pets/` | 含 DEX 和清单的宠物 ZIP 插件 |
 | `sdk/pet/` | 提供给作者的版本化宠物开发 SDK |
@@ -49,9 +49,9 @@ resources/
 - [微软中文离线语音](resources/tts/microsoft-offline/bundle.resource.json)：云希、晓晓两位发音人，需要 Android 8.0 及以上的 ARM64 运行环境。资源中心下载后在朗读设置中选择；更新可直接覆盖，无需先删包。
 - [MiMo V2.5](resources/tts/bundled/mimo_v25_tts.resource.json)、[StepAudio 2.5](resources/tts/bundled/stepaudio_25_tts.resource.json)、[Mossland](resources/tts/bundled/mossland_tts.resource.json)：在线朗读脚本，使用前需要配置各自的 API Key。
 - [HTTP TTS 模板](resources/tts/http-template-example/README.md)：仅供开发参考，未上架资源中心。
-- [暖纸 NG 主题](resources/themes/warm-paper-example/README.md)：包含日夜配色的原生主题包。
+- [暖纸主题](resources/themes/warm-paper-example/README.md)：包含日夜配色的原生主题包。
 
-工具回归使用隔离临时夹具，资产检查只读取上述资源与示例，不依赖未提交的本地 TTS 文件。目录检查通过不代表资源已经在 NG 实机验收。
+工具回归使用隔离临时夹具，资产检查只读取上述资源与示例，不依赖未提交的本地 TTS 文件。目录检查通过不代表资源已经在 幽梦·阅读 实机验收。
 
 ## 本地验证
 
@@ -81,7 +81,7 @@ python3 -B test/font-preview.test.py
 2. PR 检查使用目标分支中的可信生成器读取候选资源，只做检查，不执行投稿脚本或发布索引。
 3. 首次建立云端仓库时，手动运行一次“更新资源目录”，勾选 `bootstrap` 初始化目录；之后 `main` 接收获准提交时，Actions 自动测试、生成索引并更新 `catalog` 分支。
 4. 发布器优先使用资源名称前两个可见字符生成方形缩略图，例如“风云体”显示“风云”；字符必须由源字体真实支持，缺字时改用该字体已有的样字。详情使用固定的中文、英文、数字标点样例，源字体缺字时用仓库固定补字字体混排。图片随索引一并发布，不需要作者手动截图或维护预览字段。
-5. NG 客户端固定一次 `catalog` 提交读取索引和预览图，再按 `sourceCommit` 下载源文件。客户端无需遍历仓库，也不依赖 Releases。
+5. 幽梦·阅读 客户端固定一次 `catalog` 提交读取索引和预览图，再按 `sourceCommit` 下载源文件。客户端无需遍历仓库，也不依赖 Releases。
 
 目录同时自动记录每项资源的 `publishedAt`（首次收录）和 `updatedAt`（最近一次安装内容变更），统一保存为 UTC 时间。取值来自对应受信源提交的提交时间，不使用文件修改时间或任务运行时间。只改说明、移动文件或重复发布不会刷新日期。
 
@@ -103,9 +103,9 @@ python3 -B test/font-preview.test.py
 
 ## 发布与验收范围
 
-本地测试覆盖目录、版本和 Git 发布行为，不代表实际 GitHub Actions、分支规则、访问凭据、网络分发或 NG 客户端已经验证。工作流推送后，还需要在真实 GitHub 仓库完成首次目录初始化、PR 检查和自动发布验证。
+本地测试覆盖目录、版本和 Git 发布行为，不代表实际 GitHub Actions、分支规则、访问凭据、网络分发或 幽梦·阅读 客户端已经验证。工作流推送后，还需要在真实 GitHub 仓库完成首次目录初始化、PR 检查和自动发布验证。
 
-根目录的 `catalog.config.json` 用 `purposes` 声明四个一级用途，用每个分类的 `purpose` 关联用途；`categories` 继续描述 `resources/` 下真实可安装的资源类型。显示名称与用途不参与安装版本比较，分类 ID、资源 ID 和文件路径保持稳定。生成器只读取该目录中的资源说明；新增任意目录不会自动赋予 NG 一种新安装能力，NG 仍需要对应的类型适配器。
+根目录的 `catalog.config.json` 用 `purposes` 声明四个一级用途，用每个分类的 `purpose` 关联用途；`categories` 继续描述 `resources/` 下真实可安装的资源类型。显示名称与用途不参与安装版本比较，分类 ID、资源 ID 和文件路径保持稳定。生成器只读取该目录中的资源说明；新增任意目录不会自动赋予 幽梦·阅读 一种新安装能力，幽梦·阅读 仍需要对应的类型适配器。
 
 ## 宠物插件
 

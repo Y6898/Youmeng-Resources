@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "tts.microsoft-offline",
   "name": "微软中文离线语音",
-  "author": "Microsoft（语音与引擎） / 阅读 NG（整合）",
+  "author": "Microsoft（语音与引擎） / 幽梦（整合）",
   "description": "云希、晓晓两位普通话发音人。下载后可离线朗读，需要 Android 8.0 及以上的 ARM64 运行环境。在朗读设置中选择微软离线语音即可使用。",
   "payload": {
     "path": "resources/tts/microsoft-offline/microsoft-offline-zh-cn.zip",
