@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
   "type": "read_preset",
   "resources": [
     {
       "id": "read.preset.dunhuang_letter",
       "name": "敦煌绮笺",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 2,
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z",
@@ -39,7 +39,7 @@
     {
       "id": "read.preset.jianghu_letter",
       "name": "江湖驿书",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 2,
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z",
@@ -72,7 +72,7 @@
     {
       "id": "read.preset.starry_letter",
       "name": "星河秘笺",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 2,
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z",

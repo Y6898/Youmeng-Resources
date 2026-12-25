@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
   "resources": {
     "background.example.warm-paper": {
       "type": "background",

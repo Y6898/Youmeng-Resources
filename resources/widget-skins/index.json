@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
   "type": "widget_skin",
   "resources": [
     {
       "id": "ng.home_skin.blue_fish",
       "name": "蓝色大肥鱼",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T04:16:03.000Z",
       "updatedAt": "2026-11-15T04:16:03.000Z",
@@ -32,7 +32,7 @@
     {
       "id": "ng.home_skin.night_desk",
       "name": "夜灯书桌",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T00:50:53.000Z",
       "updatedAt": "2026-11-15T00:50:53.000Z",
@@ -57,7 +57,7 @@
     {
       "id": "ng.home_skin.storybook",
       "name": "绘本书屋",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-15T00:50:53.000Z",
       "updatedAt": "2026-11-15T00:50:53.000Z",

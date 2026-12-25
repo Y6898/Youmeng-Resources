@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
   "type": "tts",
   "resources": [
     {
@@ -27,7 +27,7 @@
     {
       "id": "tts.microsoft-offline",
       "name": "微软中文离线语音",
-      "author": "Microsoft（语音与引擎） / 阅读 NG（整合）",
+      "author": "Microsoft（语音与引擎） / 幽梦（整合）",
       "versionCode": 1,
       "publishedAt": "2026-11-15T21:20:20.000Z",
       "updatedAt": "2026-11-15T21:20:20.000Z",

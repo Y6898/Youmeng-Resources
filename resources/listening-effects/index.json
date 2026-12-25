@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
   "type": "listening_effect",
   "resources": [
     {
       "id": "listening.effect.cats",
       "name": "好奇猫咪",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-17T06:40:20.000Z",
       "updatedAt": "2026-11-17T06:40:20.000Z",
@@ -44,7 +44,7 @@
     {
       "id": "listening.effect.rain-night",
       "name": "雨夜",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-17T06:40:20.000Z",
       "updatedAt": "2026-11-17T06:40:20.000Z",
@@ -82,7 +82,7 @@
     {
       "id": "listening.effect.sakura",
       "name": "湖畔樱花",
-      "author": "阅读 NG",
+      "author": "幽梦",
       "versionCode": 1,
       "publishedAt": "2026-11-17T06:40:20.000Z",
       "updatedAt": "2026-11-17T06:40:20.000Z",

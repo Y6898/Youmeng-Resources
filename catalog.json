@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "6aa5c2d8ea92b7040a90c4e183e1f62b2f4410f0",
+  "sourceCommit": "190db14cf4ce8ef944a007e7da8ebba5729a6131",
   "purposes": [
     {
       "id": "reading",
@@ -27,7 +27,7 @@
       "purpose": "reading",
       "index": "resources/read-presets/index.json",
       "count": 3,
-      "indexSha256": "10989d3f9669711494b3fa9333e8406ac7b3aa409acca3d7b58c9a0dd1ecc114"
+      "indexSha256": "376690668582c207e7a516cbe8e2b921e601144af9242b135361bc7b011e83dc"
     },
     {
       "id": "themes",
@@ -36,7 +36,7 @@
       "purpose": "appearance",
       "index": "resources/themes/index.json",
       "count": 7,
-      "indexSha256": "912fa8a6ddfbb14a2074017ac1ce7d349d8cbfcf85212f47c0e51a9d164893ca"
+      "indexSha256": "584f8e3486d7cae8600db38c61f5a834a7796c6f6968fcfd89ccfa0173915085"
     },
     {
       "id": "widget-skins",
@@ -45,7 +45,7 @@
       "purpose": "appearance",
       "index": "resources/widget-skins/index.json",
       "count": 3,
-      "indexSha256": "971920a4f319121da865d3ecd8d2797b9232b27a4ba4610292de06885fdbe076"
+      "indexSha256": "7882ee866e48a08f4821b73011888d72fdd2c02ce03628558adfdf18b976c027"
     },
     {
       "id": "tts",
@@ -54,7 +54,7 @@
       "purpose": "listening",
       "index": "resources/tts/index.json",
       "count": 6,
-      "indexSha256": "d083e193ccff207d554df445b6afb9fb9252ec5ab9602beaf63b71d0301f37e6"
+      "indexSha256": "850096a64b29978b5fd9a22340524ec500d3fca7cb392cb6ecfaed6e4cae19d6"
     },
     {
       "id": "listening-effects",
@@ -63,7 +63,7 @@
       "purpose": "listening",
       "index": "resources/listening-effects/index.json",
       "count": 3,
-      "indexSha256": "cbc723390dfd91b93261d92418728b02faf3fe1681aa2a5129247dce99bf0d5c"
+      "indexSha256": "f4f97a70044e067ba5c25aa7b06b46a20cbabfff8c8e13c8ba45bdc9df191fdb"
     },
     {
       "id": "pets",
@@ -72,7 +72,7 @@
       "purpose": "pets",
       "index": "resources/pets/index.json",
       "count": 2,
-      "indexSha256": "6d50b09add21d93fac1694676c830d60607659ea5dc4481f1448df0e055688e6"
+      "indexSha256": "ab8ff8fc83ec817936c6c6acc0bc8d1761c34192d3e5deefbbcba50fdb7c21d4"
     }
   ]
 }
