@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "tts.mimo_v25_tts",
+  "author": "幽梦",
   "description": "小米 MiMo V2.5 在线语音脚本，使用前需配置 MiMo API Key。",
   "tags": [
     "在线",

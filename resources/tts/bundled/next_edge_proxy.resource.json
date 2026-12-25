@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "tts.next_edge_proxy",
+  "author": "幽梦",
   "description": "通过 LibreTTS 中转使用 Edge 语音，服务可用性取决于中转方。",
   "tags": [
     "在线",

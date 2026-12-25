@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "tts.mossland_tts",
+  "author": "幽梦",
   "description": "Mossland 在线语音脚本，使用前需配置 Mossland API Key。",
   "tags": [
     "在线",
