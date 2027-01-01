@@ -2,7 +2,7 @@
 // @schema 1
 // @version 1.0.0
 // @uuid ng_resource_example_http_template
-// @author 阅读 NG 示例
+// @author 幽梦 示例
 // @enabled false
 // @cookieJar false
 // @audioType audio/mpeg
