@@ -5,7 +5,7 @@
     {
       "id": "tts.builtin_microsoft_translator",
       "name": "微软翻译",
-      "author": "幽梦",
+      "author": "Legado",
       "versionCode": 1,
       "publishedAt": "2026-11-15T05:23:01.000Z",
       "updatedAt": "2026-11-15T05:23:01.000Z",
@@ -21,6 +21,27 @@
       "tags": [
         "在线",
         "中文"
+      ]
+    },
+    {
+      "id": "tts.fish_audio",
+      "name": "Fish Audio",
+      "author": "幽梦",
+      "versionCode": 1,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
+      "payload": {
+        "path": "resources/tts/bundled/fish_audio.js",
+        "format": "js",
+        "size": 180839,
+        "sha256": "0699dda3962bbf887f71a91cb56f530abd7d12b03c752ae55a778f0e2d1d84b0",
+        "engineId": "local_fish_userkey_all_v1"
+      },
+      "description": "可离线浏览 638 个音色。在线合成需配置个人 Fish API Key，正文、音色编号和可选的演绎指令会发送至 Fish Audio。",
+      "versionName": "1.1.0",
+      "tags": [
+        "在线",
+        "需 API Key"
       ]
     },
     {
@@ -59,7 +80,7 @@
     {
       "id": "tts.mimo_v25_tts",
       "name": "Xiaomi MiMo V2.5 TTS",
-      "author": "幽梦",
+      "author": "Legado",
       "versionCode": 1,
       "publishedAt": "2026-11-15T07:49:34.000Z",
       "updatedAt": "2026-11-15T07:49:34.000Z",
@@ -80,7 +101,7 @@
     {
       "id": "tts.mossland_tts",
       "name": "Mossland",
-      "author": "幽梦",
+      "author": "Legado NG",
       "versionCode": 1,
       "publishedAt": "2026-11-15T07:49:34.000Z",
       "updatedAt": "2026-11-15T07:49:34.000Z",
@@ -101,7 +122,7 @@
     {
       "id": "tts.next_edge_proxy",
       "name": "Next Edge TTS",
-      "author": "幽梦",
+      "author": "Legado",
       "versionCode": 1,
       "publishedAt": "2026-11-15T05:23:01.000Z",
       "updatedAt": "2026-11-15T05:23:01.000Z",
@@ -122,7 +143,7 @@
     {
       "id": "tts.stepaudio_25_tts",
       "name": "阶跃星辰 StepAudio 2.5 TTS",
-      "author": "幽梦",
+      "author": "Legado NG local adapter",
       "versionCode": 1,
       "publishedAt": "2026-11-15T07:49:34.000Z",
       "updatedAt": "2026-11-15T07:49:34.000Z",

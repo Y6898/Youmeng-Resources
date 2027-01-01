@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "2791b3e8e55c9dc5c9042c0a9aa354d3cfc10d3c",
+  "sourceCommit": "8699ddbed5a59c65d9510dea2915168a0235c3fe",
   "type": "theme",
   "resources": [
     {
       "id": "effect.cats",
       "name": "好奇猫咪",
       "author": "幽梦",
-      "versionCode": 1,
+      "versionCode": 2,
       "publishedAt": "2026-11-08T02:35:37.000Z",
-      "updatedAt": "2026-11-08T02:35:37.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/effect-cats/effect.cats-2-theme.zip",
         "format": "zip",
-        "size": 4946610,
-        "sha256": "6f9255557fd3d24183394192232bed78204e9866cdff8b1fd68db6ac1db7b6a8"
+        "size": 4912483,
+        "sha256": "dfb628d8fb258fe3e15720e439e801f2de95faf23726782bbde58390b532d6fe"
       },
       "description": "原为幽梦内置主题，两只小猫在栅栏后探头，带树叶和光影动效。",
       "versionName": "1.1",
@@ -29,14 +29,14 @@
       "id": "effect.sakura",
       "name": "湖畔樱花",
       "author": "幽梦",
-      "versionCode": 1,
+      "versionCode": 2,
       "publishedAt": "2026-11-08T02:35:37.000Z",
-      "updatedAt": "2026-11-08T02:35:37.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/effect-sakura/effect.sakura-2-theme.zip",
         "format": "zip",
-        "size": 2257769,
-        "sha256": "640df29be08a223a3343d37f5e7f1ffc7c1776b8b1942a1fc8f839385a23847a"
+        "size": 2226828,
+        "sha256": "a714f9b3c20f3d6030d897dbbff4a8d2926b2f67442416b5218486c656959b5f"
       },
       "description": "原为幽梦内置主题，樱花随风飘落，湖面泛起涟漪。",
       "versionName": "1.1",
@@ -51,14 +51,14 @@
       "id": "ng.theme.autumn_mountains",
       "name": "秋山书意",
       "author": "幽梦",
-      "versionCode": 1,
+      "versionCode": 2,
       "publishedAt": "2026-11-08T01:24:55.000Z",
-      "updatedAt": "2026-11-08T01:24:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/autumn-mountains/autumn-mountains.zip",
         "format": "zip",
-        "size": 3953275,
-        "sha256": "7127f078750f7ca3fdfefe8bb89200ff0157ced9a6b0150939d01fbc82547bdb"
+        "size": 3953214,
+        "sha256": "3e5df14f975332d12a5a353dd54322ed9433511a080d8ef360aa90759d31833b"
       },
       "description": "原为幽梦内置主题，白天是红枫与远山，夜里是月下山景。",
       "versionName": "1.0.1"
@@ -67,30 +67,30 @@
       "id": "ng.theme.bamboo_shadow",
       "name": "竹影之韵",
       "author": "幽梦",
-      "versionCode": 1,
+      "versionCode": 2,
       "publishedAt": "2026-11-09T10:54:54.000Z",
-      "updatedAt": "2026-11-09T10:54:54.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/bamboo-shadow/bamboo-shadow.zip",
         "format": "zip",
-        "size": 2557012,
-        "sha256": "2ed476b7e088e1ffdb4a0b235b2c1f893daefd3597b4db7a9532c8a9014334ff"
+        "size": 2556996,
+        "sha256": "11c65bd97ab9b8746673ec3c91fcee3efbbe702d3466e330707d7066023d8f11"
       },
-      "description": "原为幽梦内置主题「竹影之韵」的改版，青绿底纹上疏落的竹叶与竹影相映。",
+      "description": "原幽梦内置主题「竹影之韵」的改版，青绿底纹上疏落的竹叶与竹影相映。",
       "versionName": "1.0.0"
     },
     {
       "id": "ng.theme.claude_and_bluefish",
       "name": "Claude与大肥鱼",
       "author": "幽梦",
-      "versionCode": 1,
+      "versionCode": 2,
       "publishedAt": "2026-11-15T04:39:11.000Z",
-      "updatedAt": "2026-11-15T04:39:11.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/claude-and-bluefish/claude-and-bluefish.zip",
         "format": "zip",
-        "size": 19042695,
-        "sha256": "e8d166da53cd386b6db14f9033f4c5ac488319e587f8187ff72dc9e3529448bd"
+        "size": 19042691,
+        "sha256": "5dd58d42e4f41e135deac9eb3feca0fc4283f4343b3a7d01c12db78f34e7c08a"
       },
       "description": "白天在窗边读书小憩，夜里在月光下讲故事。",
       "versionName": "1.0.0",
@@ -104,14 +104,14 @@
       "id": "ng.theme.storybook_house",
       "name": "绘本书屋",
       "author": "幽梦",
-      "versionCode": 1,
+      "versionCode": 2,
       "publishedAt": "2026-11-08T01:24:55.000Z",
-      "updatedAt": "2026-11-08T01:24:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/storybook-house/storybook-house.zip",
         "format": "zip",
-        "size": 2910576,
-        "sha256": "0c1a02a6c8c3cee5900f40899121ff5628230ce726a147d4f038c2d1c7e6a5d4"
+        "size": 2896800,
+        "sha256": "7315e9d1e2f8669b20b8f7e39fb7f94ea6669ce91fb4948e622fba665064596f"
       },
       "description": "原为幽梦内置主题，白天有趴在书上的小猫，夜里亮起一盏暖灯。",
       "versionName": "1.0.1"
@@ -120,14 +120,14 @@
       "id": "ng.theme.summer_childhood",
       "name": "夏日童趣",
       "author": "幽梦",
-      "versionCode": 2,
+      "versionCode": 3,
       "publishedAt": "2026-11-08T01:24:55.000Z",
-      "updatedAt": "2026-11-09T23:56:16.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
       "payload": {
         "path": "resources/themes/summer-childhood/summer-childhood.zip",
         "format": "zip",
-        "size": 12958036,
-        "sha256": "126bb7525e8fe300931c0b85183c43222d5de96c167db52914dee7e2e26a9fe9"
+        "size": 12961209,
+        "sha256": "9ecd5cd7eccdde91c934bc289e828cd0d725d1c25d021feccf1a22f5af933059"
       },
       "description": "原为幽梦内置主题，白天在荷塘边垂钓，夜里看莲叶间的点点萤火。",
       "versionName": "1.0.2"

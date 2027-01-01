@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "2791b3e8e55c9dc5c9042c0a9aa354d3cfc10d3c",
+  "sourceCommit": "8699ddbed5a59c65d9510dea2915168a0235c3fe",
   "purposes": [
     {
       "id": "reading",
@@ -26,8 +26,8 @@
       "type": "read_preset",
       "purpose": "reading",
       "index": "resources/read-presets/index.json",
-      "count": 3,
-      "indexSha256": "376690668582c207e7a516cbe8e2b921e601144af9242b135361bc7b011e83dc"
+      "count": 7,
+      "indexSha256": "10a783c43ced1d05df24c28653b9bc059d73547c61f97fe9fec7f42ee7959c8e"
     },
     {
       "id": "themes",
@@ -36,7 +36,7 @@
       "purpose": "appearance",
       "index": "resources/themes/index.json",
       "count": 7,
-      "indexSha256": "584f8e3486d7cae8600db38c61f5a834a7796c6f6968fcfd89ccfa0173915085"
+      "indexSha256": "aba63821f48d67f55f22791a2be80d929ffe68690d68d020909a6f4793d449e0"
     },
     {
       "id": "widget-skins",
@@ -53,8 +53,8 @@
       "type": "tts",
       "purpose": "listening",
       "index": "resources/tts/index.json",
-      "count": 6,
-      "indexSha256": "8ed0bb4327b9464d7ff68aaa4cbb057ed03aa4dd767b1aa4980ccb246faa8de1"
+      "count": 7,
+      "indexSha256": "1fe5c69cbbf3323d58026f08be77dd745feae8114d13bfa102ddc2d186f2db99"
     },
     {
       "id": "listening-effects",
@@ -62,8 +62,8 @@
       "type": "listening_effect",
       "purpose": "listening",
       "index": "resources/listening-effects/index.json",
-      "count": 3,
-      "indexSha256": "f4f97a70044e067ba5c25aa7b06b46a20cbabfff8c8e13c8ba45bdc9df191fdb"
+      "count": 8,
+      "indexSha256": "6102f5dae88f846668aa2d2deb5e1e9f408b6b7e7745b7a45c88e50138546c4c"
     },
     {
       "id": "pets",

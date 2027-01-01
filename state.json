@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "2791b3e8e55c9dc5c9042c0a9aa354d3cfc10d3c",
+  "sourceCommit": "8699ddbed5a59c65d9510dea2915168a0235c3fe",
   "resources": {
     "background.example.warm-paper": {
       "type": "background",
@@ -12,19 +12,19 @@
     },
     "effect.cats": {
       "type": "theme",
-      "versionCode": 1,
-      "fingerprint": "eb1c0d2fe0757b12dd8f8824c567dde012d88beaeefd35607d3cba6211f3bab9",
+      "versionCode": 2,
+      "fingerprint": "9c651360f06da769b326e12f444a3e78871233111821f30978af14f278d106be",
       "active": true,
       "publishedAt": "2026-11-08T02:35:37.000Z",
-      "updatedAt": "2026-11-08T02:35:37.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "effect.sakura": {
       "type": "theme",
-      "versionCode": 1,
-      "fingerprint": "5947673fdc7ceddbab9939432a1acd8de7456d55d0e51fa8fcebd989cd48be57",
+      "versionCode": 2,
+      "fingerprint": "4778c8f29dc27fd4ae1bf877e7559d813e390a7ac038596a28673e420b75d802",
       "active": true,
       "publishedAt": "2026-11-08T02:35:37.000Z",
-      "updatedAt": "2026-11-08T02:35:37.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "font.example.noto-sans": {
       "type": "font",
@@ -44,27 +44,67 @@
     },
     "listening.effect.cats": {
       "type": "listening_effect",
-      "versionCode": 1,
-      "fingerprint": "dfe2d6c0057d1c334a873d89fcccb342a34974365bbec1036641bbdb59637fcd",
+      "versionCode": 2,
+      "fingerprint": "ad425220a16d6096e265c66498804630887a97e2c13284fefc5994f40cf9cff2",
       "active": true,
       "publishedAt": "2026-11-17T06:40:20.000Z",
-      "updatedAt": "2026-11-17T06:40:20.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "listening.effect.rain-night": {
       "type": "listening_effect",
-      "versionCode": 1,
-      "fingerprint": "41e8810d65147dcd79b6d01f797c8cb7009280eea47c5c9a60576f819b15246b",
+      "versionCode": 2,
+      "fingerprint": "c959ec73bd618602d7e3741f981eb653fb7932805abc46479c747cab2c04f399",
       "active": true,
       "publishedAt": "2026-11-17T06:40:20.000Z",
-      "updatedAt": "2026-11-17T06:40:20.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "listening.effect.sakura": {
       "type": "listening_effect",
-      "versionCode": 1,
-      "fingerprint": "a03014fa223aa206272c0c7f7bb611dff0ed5302d8a85ef421a5a292a13659bc",
+      "versionCode": 2,
+      "fingerprint": "a030fa2ffbefc049e48ba5c9857467df84a61ff18d4cb01415bc6ad6193c55d8",
       "active": true,
       "publishedAt": "2026-11-17T06:40:20.000Z",
-      "updatedAt": "2026-11-17T06:40:20.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
+    "listening.nocturnes.moonlight": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "9c8eaf44cad8b18922d026311490e815af6c96148432da611bb9019e9ba7797a",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
+    "listening.nocturnes.rail": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "3b85bd4976125e890d82c68b4ee57225478d3c5719ddd8c83d4ccf1cbbf3d9a4",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
+    "listening.nocturnes.rain": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "5837aa70a40f51fae9a720088f9e9f967be0ab02b9db3c585a4e1f0e9ef353fc",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
+    "listening.nocturnes.tide": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "35175cc6c6de0ecf2b6eae59a9415f2a372a0ec599b48baacac1d72679e788c3",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
+    "listening.pelagic.medusae": {
+      "type": "listening_effect",
+      "versionCode": 1,
+      "fingerprint": "a6c05528ddd9109d5b965afd662bff7d3e27b8beb6f2000742744c9e6c408fc9",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "ng.home_skin.blue_fish": {
       "type": "widget_skin",
@@ -92,43 +132,43 @@
     },
     "ng.theme.autumn_mountains": {
       "type": "theme",
-      "versionCode": 1,
-      "fingerprint": "483e79b60d78e343e83b08cdb85cea876c05d58395c11ab13749379eacc28b6f",
+      "versionCode": 2,
+      "fingerprint": "fb5b4b64e13a1280b3f2475f98f3af7d6ad71421a8c41afa4436a781cc587e94",
       "active": true,
       "publishedAt": "2026-11-08T01:24:55.000Z",
-      "updatedAt": "2026-11-08T01:24:55.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "ng.theme.bamboo_shadow": {
       "type": "theme",
-      "versionCode": 1,
-      "fingerprint": "557461db553f59c7c399f2c4d1f9d3456256bdc6c86cf0376415a82b17699783",
+      "versionCode": 2,
+      "fingerprint": "76e9914e71dd5fa160fbd7ab7211e97a83587295109e6d23a5c2792b25336513",
       "active": true,
       "publishedAt": "2026-11-09T10:54:54.000Z",
-      "updatedAt": "2026-11-09T10:54:54.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "ng.theme.claude_and_bluefish": {
       "type": "theme",
-      "versionCode": 1,
-      "fingerprint": "f0bdbfabd160d86596b8b516628d9dea73697e6ad0e38c436bc615679bdee35c",
+      "versionCode": 2,
+      "fingerprint": "2adbf2874fc6faa31d2e5e3f84d2919287930d903dcce467db6d8c4ef6f2d94e",
       "active": true,
       "publishedAt": "2026-11-15T04:39:11.000Z",
-      "updatedAt": "2026-11-15T04:39:11.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "ng.theme.storybook_house": {
       "type": "theme",
-      "versionCode": 1,
-      "fingerprint": "40f61fd810b29984e7fafe42b9fda98fb8f0130654e860d4371ca973ae05c83f",
+      "versionCode": 2,
+      "fingerprint": "74358bbbb1fb6dc94afe8e25267df67762aa46bd1cc602dd424f9948a0c7148d",
       "active": true,
       "publishedAt": "2026-11-08T01:24:55.000Z",
-      "updatedAt": "2026-11-08T01:24:55.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "ng.theme.summer_childhood": {
       "type": "theme",
-      "versionCode": 2,
-      "fingerprint": "19ea593c6fe4ccb7b45afce390d87a2b4d0097c37ee7aee0246ee5fe83e6e700",
+      "versionCode": 3,
+      "fingerprint": "01f9d20403f987f162c89b79cd2f229b83aa076acd1c75fd6a341c16a4ffd062",
       "active": true,
       "publishedAt": "2026-11-08T01:24:55.000Z",
-      "updatedAt": "2026-11-09T23:56:16.000Z"
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "pet.blue_fish": {
       "type": "pet",
@@ -148,6 +188,14 @@
       "updatedAt": "2026-11-05T16:42:35.000Z",
       "pluginId": "gugugaga"
     },
+    "read.preset.changan_zhaomu": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "33b55a8443a832c3116ffdc69e02155778b213da79528b3b2e681278c378cd61",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
     "read.preset.dunhuang_letter": {
       "type": "read_preset",
       "versionCode": 2,
@@ -164,6 +212,14 @@
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z"
     },
+    "read.preset.mist_sea": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "2b4bc069b62857146e35b468e7d7d5ba77ed4d8a1cf13a8519bc8bc35775a747",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
     "read.preset.starry_letter": {
       "type": "read_preset",
       "versionCode": 2,
@@ -171,6 +227,22 @@
       "active": true,
       "publishedAt": "2026-11-14T09:03:36.000Z",
       "updatedAt": "2026-11-14T09:40:06.000Z"
+    },
+    "read.preset.whale_letter": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "7795d0dc3135dd75260cb174c116db02c3fa985056325f0a6fa4d1b31d851f7c",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
+    },
+    "read.preset.yanbo_yili": {
+      "type": "read_preset",
+      "versionCode": 1,
+      "fingerprint": "8c1b68adda9e27a3a71709f8a970145af250731cd3b8a1d98f8109eef73e1f3e",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z"
     },
     "theme.example.warm-paper": {
       "type": "theme",
@@ -197,6 +269,15 @@
       "publishedAt": "2026-10-26T10:52:23.000Z",
       "updatedAt": "2026-10-26T10:52:23.000Z",
       "engineId": "ng_resource_example_http_template"
+    },
+    "tts.fish_audio": {
+      "type": "tts",
+      "versionCode": 1,
+      "fingerprint": "227867748113746d278e999fcbb5c38c01a6a8a7bb8eaa9ec00a37eabf3d1836",
+      "active": true,
+      "publishedAt": "2027-01-01T12:44:55.000Z",
+      "updatedAt": "2027-01-01T12:44:55.000Z",
+      "engineId": "local_fish_userkey_all_v1"
     },
     "tts.microsoft-offline": {
       "type": "tts",
